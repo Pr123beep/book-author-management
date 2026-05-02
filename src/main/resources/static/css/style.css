@@ -1,0 +1,214 @@
+/* ---------- Global ---------- */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4ecf3 100%);
+    color: #2c3e50;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    background: #1f2d3d;
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.navbar .brand {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.navbar nav a {
+    color: #d8e2ee;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar nav a:hover { color: #4fc3f7; }
+
+/* ---------- Headings ---------- */
+h1, h2 {
+    color: #1f2d3d;
+    margin-bottom: 16px;
+}
+
+h1 { font-size: 1.85rem; }
+h2 { font-size: 1.35rem; }
+
+/* ---------- Cards ---------- */
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-primary  { background: #2196f3; color: #fff; }
+.btn-primary:hover  { background: #1976d2; }
+
+.btn-success  { background: #4caf50; color: #fff; }
+.btn-success:hover  { background: #388e3c; }
+
+.btn-warning  { background: #ff9800; color: #fff; }
+.btn-warning:hover  { background: #f57c00; }
+
+.btn-secondary { background: #607d8b; color: #fff; }
+.btn-secondary:hover { background: #455a64; }
+
+.btn-sm { padding: 5px 12px; font-size: 0.85rem; }
+
+/* ---------- Tables ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+table th, table td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #e6ebf1;
+    font-size: 0.95rem;
+}
+
+table thead th {
+    background: #1f2d3d;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.5px;
+}
+
+table tbody tr:hover { background: #f4f8fb; }
+
+table tbody tr:last-child td { border-bottom: none; }
+
+/* ---------- Forms ---------- */
+form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+form label {
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #34495e;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form select {
+    padding: 9px 11px;
+    border: 1px solid #ccd6e0;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+    background: #fff;
+}
+
+form input:focus, form select:focus {
+    border-color: #2196f3;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(33,150,243,0.15);
+}
+
+form .form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+/* ---------- Alerts ---------- */
+.alert {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #2e7d32; }
+.alert-error   { background: #fdecea; color: #c62828; border-left: 4px solid #c62828; }
+
+.field-error {
+    color: #c62828;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+/* ---------- Misc ---------- */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.empty {
+    text-align: center;
+    color: #777;
+    padding: 30px 0;
+    font-style: italic;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 9px;
+    background: #e3f2fd;
+    color: #1565c0;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    margin-right: 4px;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    margin-bottom: 30px;
+}
+
+.hero h1 { font-size: 2.4rem; margin-bottom: 10px; }
+.hero p  { color: #5b6b7a; font-size: 1.05rem; }
+
+.hero .actions { margin-top: 24px; }
+.hero .actions .btn { margin: 0 6px; }
